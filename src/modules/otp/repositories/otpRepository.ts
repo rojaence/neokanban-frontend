@@ -36,7 +36,7 @@ export const getActive = async (payload: OtpCodeReq) => {
 };
 
 export const generateCodeByEmail = async (payload: OtpEmailCodeReq) => {
-  const { data } = await HttpClient.post<HttpResponse<ValidOtpRes>>(
+  const { data } = await HttpClient.post<HttpResponse<GeneratedOtpRes>>(
     `${BASE_OTP_PATH}/email/generate`,
     payload,
   );

@@ -22,7 +22,7 @@ export const translationResources = {
 void i18n
 .use(initReactI18next).init({
   lng: 'es',
-  debug: true,
+  debug: false,
   fallbackLng: 'en',
   ns: ['common', 'auth'],
   defaultNS: 'common',

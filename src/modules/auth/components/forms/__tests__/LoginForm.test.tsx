@@ -22,7 +22,9 @@ describe('LoginForm component', () => {
   });
 
   test('should call onSucces when valid inputs', async () => {
-    renderWithAppConfig(<LoginForm onSuccess={onSuccess} />);
+    renderWithAppConfig({
+      ui: <LoginForm onSuccess={onSuccess} />,
+    });
     const passwordInput = (await screen.findByLabelText(
       translationResources.es.auth.labels.password,
     )) as HTMLInputElement;
@@ -51,7 +53,9 @@ describe('LoginForm component', () => {
   });
 
   test('should show validation message with empty inputs', async () => {
-    renderWithAppConfig(<LoginForm onSuccess={onSuccess} />);
+    renderWithAppConfig({
+      ui: <LoginForm onSuccess={onSuccess} />,
+    });
     const submitButton = screen.getByRole('button', {
       name: translationResources.es.auth.logIn,
     });
@@ -66,7 +70,9 @@ describe('LoginForm component', () => {
   });
 
   test('should show validation message with password empty', async () => {
-    renderWithAppConfig(<LoginForm onSuccess={onSuccess} />);
+    renderWithAppConfig({
+      ui: <LoginForm onSuccess={onSuccess} />,
+    });
     const submitButton = screen.getByRole('button', {
       name: translationResources.es.auth.logIn,
     });

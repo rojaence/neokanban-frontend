@@ -40,7 +40,9 @@ describe('ForgotPassword view', () => {
   });
 
   test('should render correct form componenet by step', async () => {
-    renderWithAppConfig(<ForgotPassword />);
+    renderWithAppConfig({
+      ui: <ForgotPassword />,
+    });
     const emailInput = (await screen.findByLabelText(
       translationResources.es.auth.labels.email,
     )) as HTMLInputElement;

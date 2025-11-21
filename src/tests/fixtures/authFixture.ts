@@ -1,8 +1,14 @@
+import type { AuthAccessDto } from '@/modules/auth/models/AuthLogin';
 import type { UserProfile } from '@/modules/auth/models/UserProfile';
 
 export const userCredentials = {
   username: 'fakeuser',
   password: 'User123!',
+};
+
+export const authAccess: AuthAccessDto = {
+  accessToken: 'accessToken',
+  refreshToken: 'refreshToken',
 };
 
 export const userProfile: UserProfile = {

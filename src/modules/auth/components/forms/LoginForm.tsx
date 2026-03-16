@@ -12,6 +12,7 @@ import {
   FormMessage,
 } from '@/shared/components/ui/form';
 import { Input } from '@/shared/components/ui/input';
+import { InputPassword } from '@/shared/components/ui/input-password';
 import { useLogin } from '../../services/authService';
 import type { AuthLoginDto } from '../../models/AuthLogin';
 import { ApiError } from '@/api/HttpError';
@@ -75,7 +76,7 @@ export const LoginForm = ({ onSuccess }: Props) => {
             <FormItem>
               <FormLabel>{t('auth:labels.password')}</FormLabel>
               <FormControl>
-                <Input type="password" {...field} />
+                <InputPassword {...field} />
               </FormControl>
               <FormMessage />
             </FormItem>

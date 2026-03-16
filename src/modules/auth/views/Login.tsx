@@ -35,9 +35,13 @@ export const Login = () => {
         <CardContent>
           <LoginForm onSuccess={navigateToDashboard} />
         </CardContent>
-        <CardFooter className="justify-center">
+        <CardFooter className="justify-center flex-col gap-4">
           <Link to={AuthFullRoutePaths.forgotPassword}>
             {t('forgotPassword')}
+          </Link>
+          <Link to={AuthFullRoutePaths.register} className="flex gap-2">
+            <span>{t('register.noAccount')}</span>
+            <span>{t('register.registerLink')}</span>
           </Link>
         </CardFooter>
       </Card>

@@ -8,7 +8,8 @@
   },
   "validations": {
     "required": "El campo es requerido",
-    "invalidEmail": "Ingrese un email válido"
+    "invalidEmail": "Ingrese un email válido",
+    "maxLength": "El campo no puede tener más de {{length}} caracteres"
   },
   "routes": {
     "home": "inicio",

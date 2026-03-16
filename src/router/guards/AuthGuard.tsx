@@ -17,6 +17,7 @@ export const AuthGuard = ({ children }: Props) => {
   const freeRoutes = [
     AuthFullRoutePaths.login,
     AuthFullRoutePaths.forgotPassword,
+    AuthFullRoutePaths.register,
   ];
 
   if (
